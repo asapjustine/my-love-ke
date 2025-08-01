@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Girlfriend's Day, Ke! ❤️</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #ff9eb8, #ffcce1);
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      overflow-x: hidden;
+    }
+    h1 {
+      font-size: 3rem;
+      margin-top: 40px;
+      color: #fff;
+      text-shadow: 2px 2px 10px rgba(255, 0, 100, 0.6);
+      animation: fadeIn 2s ease-in-out;
+    }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 20px;
+      color: #ffe6f0;
+      animation: fadeIn 3s ease-in-out;
+    }
+    .message {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 20px;
+      max-width: 700px;
+      margin: 30px auto;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      color: #fff;
+      box-shadow: 0 4px 20px rgba(255, 182, 193, 0.4);
+      animation: slideUp 2.5s ease;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+    }
+    .heart {
+      position: absolute;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 20px;
+      animation: floatUp 6s linear infinite;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(100vh) scale(1); opacity: 1; }
+      100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Happy Girlfriend's Day, Ke! ❤️</h1>
+  <h2>From your Tine 💕</h2>
+  <div class="message">
+    <p>happy girlfriend's day sa gf ko na love na love! just want to take a moment to say thank you for being you. for loving me even on my bad days, for your patience, your smile, and the way you make everything feel lighter.</p>
+    <p>i know may mga times na dumadaan tayo sa challenges here sa relationship natin but i want you also to know na hindi nabwasan yung love ko sayo, i just want us to be better palagi sa isa't isa at sa relationship natin. ikaw at yung relationship natin yung best part na gusto ko palaging nararamdaman.</p>
+    <p>thank you sa patuloy na pagsama sa pagharap natin sa mga challenges, life is hard pero nagiging magaan iyon dahil meron akong ke na kasama. never ako maiingayan sa mga daldal mo at sa mga rants mo, i love you baby uwi ka na!! mwahh mwahh 💕</p>
+  </div>
+  <div class="hearts"></div>
+  <script>
+    // Floating hearts
+    const heartsContainer = document.querySelector('.hearts');
+    function createHeart() {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.innerHTML = '❤';
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = (Math.random() * 3 + 3) + 's';
+      heartsContainer.appendChild(heart);
+      setTimeout(() => heart.remove(), 6000);
+    }
+    setInterval(createHeart, 500);
+  </script>
+</body>
+</html>
